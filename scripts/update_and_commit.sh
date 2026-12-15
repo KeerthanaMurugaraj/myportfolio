@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Refresh scholar.json and push it if the numbers changed.
-# Run by the GitHub workflow every day and by a weekly job on Keerthana's Mac.
+# Run by the GitHub workflow every day and by a daily 09:00 job on Keerthana's Mac.
 # Google Scholar often blocks GitHub's servers; a blocked fetch is only a warning,
 # so the run stays green and the next one tries again.
 set -euo pipefail

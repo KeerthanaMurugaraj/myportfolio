@@ -2,7 +2,7 @@ name: Update Scholar numbers
 
 # Refreshes scholar.json every day. Google Scholar often blocks requests from
 # GitHub's servers; when that happens the run logs a warning, leaves scholar.json
-# as it was, and the next day's run tries again. A weekly job on Keerthana's Mac
+# as it was, and the next day's run tries again. A daily 09:00 job on Keerthana's Mac
 # runs the same script (scripts/update_and_commit.sh) as a backup.
 on:
   schedule:
